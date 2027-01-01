@@ -1,6 +1,14 @@
-plugins { id 'com.android.application' }
+plugins {
+    id 'com.android.application' version '8.2.0'
+}
 android {
     namespace 'com.example.voidnext'
     compileSdk 34
-    defaultConfig { applicationId 'com.example.voidnext'; minSdk 26; targetSdk 34; versionCode 1; versionName '1.0' }
+    defaultConfig {
+        applicationId 'com.example.voidnext'
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
 }
